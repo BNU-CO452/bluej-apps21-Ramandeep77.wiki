@@ -77,7 +77,11 @@ Code needs to be added to:-
 5. Convert a mark into a grade (in the course class)
 6. Print out the Student Transcript with four grades.
 7. Calculate an average mark and grade for the Student's course.
-8. Print out the average mark and grade in the Student transcript.
+8. Print out the average mark and grade in the Student transcript.#
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test%201.PNG)
+![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test%201.PNG)
+
+
 
 ## Data Validation Testing
 
