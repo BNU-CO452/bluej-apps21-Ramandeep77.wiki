@@ -62,7 +62,7 @@ The following tests should be carried out first without any coding:-
 8. Add a ModuleMark to a student
 9. Print out the Transcript.
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test%201.PNG)
-[Link to the Terminal Window Tests Stage 1]()     
+[Link to the Terminal Window Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test1.txt)     
 
 
 ## Testing Stage 2
