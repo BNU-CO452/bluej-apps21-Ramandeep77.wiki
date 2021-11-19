@@ -80,6 +80,8 @@ Code needs to be added to:-
 8. Print out the average mark and grade in the Student transcript.#
 ![Class Diagram]https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test2.PNG)
 ![Class Diagram](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test%201.PNG)
+[Link to the Terminal Window Tests Stage 2](
+https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app212-grades/tests/test2.txt)
 
 
 
