@@ -69,7 +69,7 @@ Test stage 2 of your app by:-
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.txt.1)
 ![screen short](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.screenshot1.PNG)     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.text2)        
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
