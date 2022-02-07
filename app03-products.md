@@ -67,10 +67,8 @@ Test stage 2 of your app by:-
 
 <em>To be added by the student</em>
 
-![screen short](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.screenshot1.PNG)
-
-
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.txt.1)
+![screen short](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/blob/master/app213-products/tests/text.screenshot1.PNG)     
 [A Link to the Terminal Window Printout of Tests Stage 2]()        
 
 ## Evaluation
