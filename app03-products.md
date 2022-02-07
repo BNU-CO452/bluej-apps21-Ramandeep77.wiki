@@ -66,6 +66,8 @@ Test stage 2 of your app by:-
 9. List all products whose stock levels are below a set level
 
 <em>To be added by the student</em>
+![screent short](https://github.com/BNU-CO452/bluej-apps21-Ramandeep77/commit/530b1ec6dd9f296f9c36485d092674644dc1d671)
+
 
 [A Link to the Terminal Window Printout of Tests Stage 1]()     
 [A Link to the Terminal Window Printout of Tests Stage 2]()        
